@@ -1,0 +1,24 @@
+# Conda configuration
+
+# Show channel URLs when displaying what is going to be downloaded
+show_channel_urls: true
+
+# Automatically activate base environment (set to false if you don't want this)
+auto_activate_base: false
+
+# Default channels (uncomment and modify as needed)
+# channels:
+#   - conda-forge
+#   - defaults
+
+# Channel priority (strict = faster, flexible = more compatible)
+channel_priority: flexible
+
+# Number of threads for parallel downloads
+default_threads: 4
+
+# Environment prompt customization
+env_prompt: '({name}) '
+
+# Automatically update conda (set to false for stability)
+auto_update_conda: false

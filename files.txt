@@ -1,0 +1,28 @@
+# Dotfiles to manage
+# Lines starting with # are comments
+# Format: relative path from $HOME
+
+# Shell
+.bashrc
+.bash_profile
+.aliases
+.inputrc
+
+# Editor
+.vimrc
+
+# Terminal multiplexer
+.tmux.conf
+
+# Git
+.gitconfig
+.gitignore_global
+
+# FZF
+.fzf.bash
+
+# Conda
+.condarc
+
+# Oh-My-Bash custom theme
+.oh-my-bash/themes/my-awesome-theme/my-awesome-theme.theme.sh

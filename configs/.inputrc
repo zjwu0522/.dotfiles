@@ -1,0 +1,48 @@
+# .inputrc - Readline configuration
+# Makes command line editing much nicer
+
+# Use vi mode (comment out if you prefer emacs mode)
+# set editing-mode vi
+
+# Case-insensitive tab completion
+set completion-ignore-case on
+
+# Show all matches if ambiguous
+set show-all-if-ambiguous on
+
+# Show all matches immediately instead of ringing bell
+set show-all-if-unmodified on
+
+# Color files by types
+set colored-stats on
+
+# Append char to indicate type (like ls -F)
+set visible-stats on
+
+# Mark symlinked directories
+set mark-symlinked-directories on
+
+# Color the common prefix
+set colored-completion-prefix on
+
+# Color the common prefix in menu-complete
+set menu-complete-display-prefix on
+
+# Immediately add a trailing slash when autocompleting symlinks to directories
+set mark-symlinked-directories on
+
+# Use the text that has already been typed as the prefix for searching
+# through commands (basically more determine up/down determine behavior)
+"\e[A": history-search-backward
+"\e[B": history-search-forward
+
+# Use Alt/Meta + Delete to delete the preceding word
+"\e[3;3~": kill-word
+
+# Ctrl+Left/Right to move by words
+"\e[1;5C": forward-word
+"\e[1;5D": backward-word
+"\e[5C": forward-word
+"\e[5D": backward-word
+"\e\e[C": forward-word
+"\e\e[D": backward-word

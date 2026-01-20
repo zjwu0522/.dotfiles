@@ -1,0 +1,11 @@
+# Don't commit backup files
+*.backup
+*.bak
+*~
+
+# Don't commit local overrides
+*.local
+
+# OS files
+.DS_Store
+Thumbs.db
