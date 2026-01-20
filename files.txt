@@ -5,7 +5,6 @@
 # Shell
 .bashrc
 .bash_profile
-.aliases
 .inputrc
 
 # Editor
@@ -20,9 +19,6 @@
 
 # FZF
 .fzf.bash
-
-# Conda
-.condarc
 
 # Oh-My-Bash custom theme
 .oh-my-bash/themes/my-awesome-theme/my-awesome-theme.theme.sh

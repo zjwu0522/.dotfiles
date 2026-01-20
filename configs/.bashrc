@@ -87,9 +87,6 @@ else
   export EDITOR='vim'
 fi
 
-# Load custom aliases
-[ -f ~/.aliases ] && source ~/.aliases
-
 # Load ble.sh if installed (enhanced line editor)
 [ -f ~/.local/share/blesh/ble.sh ] && source ~/.local/share/blesh/ble.sh
 

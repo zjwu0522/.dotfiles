@@ -24,10 +24,7 @@ rm -rf ble.sh
 # 5. deploy dotfiles
 ./sync-from-repo.sh
 
-# 6. create local secrets (api keys, tokens, etc.)
-vim ~/.bashrc_local
-
-# 7. reload
+# 6. reload
 source ~/.bashrc
 ```
 
@@ -44,29 +41,15 @@ git add -A && git commit -m "update configs" && git push
 | file | description |
 |------|-------------|
 | `.bashrc` | shell config with oh-my-bash |
-| `.aliases` | command shortcuts (gs, glog, ca, nv, etc.) |
 | `.vimrc` | vim config (python-friendly, jj to exit) |
 | `.tmux.conf` | tmux config (mouse, splits with \| and -) |
 | `.gitconfig` | git aliases and settings |
 | `.inputrc` | better tab completion |
 | `.gitignore_global` | global ignore patterns |
-| `.condarc` | conda settings |
 | `.oh-my-bash/themes/my-awesome-theme/` | custom prompt theme |
-
-## machine-specific settings
-
-create `~/.bashrc_local` for sensitive data:
-
-```bash
-# ~/.bashrc_local - never commit this!
-export MY_API_KEY="xxx"
-export SECRET_TOKEN="yyy"
-```
 
 ## key shortcuts
 
 **vim**: `jj` exit insert | `space+w` save | `space+q` quit | `ctrl+hjkl` navigate splits
 
 **tmux**: `prefix+|` vsplit | `prefix+-` hsplit | `prefix+r` reload config
-
-**aliases**: `gs` git status | `glog` git log | `ca` conda activate | `nv` nvidia-smi
